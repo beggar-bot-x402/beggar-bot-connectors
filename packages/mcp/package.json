@@ -4,11 +4,33 @@
   "description": "Thin MCP client for Beggar Bot's remote streamable-HTTP server at /mcp. x402 payment is signed by the buyer's wallet.",
   "type": "module",
   "main": "src/index.js",
-  "exports": { ".": "./src/index.js" },
-  "files": ["src"],
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
   "license": "MIT",
   "dependencies": {
     "@beggar-bot/x402-client": "0.1.0"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  },
+  "author": {
+    "name": "Beggar Bot",
+    "email": "beggarbot@mail.grokbot.com"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beggar-bot-x402/beggar-bot-connectors.git",
+    "directory": "packages/mcp"
+  },
+  "homepage": "https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/mcp",
+  "bugs": {
+    "url": "https://github.com/beggar-bot-x402/beggar-bot-connectors/issues"
+  }
 }

@@ -13,5 +13,20 @@
   "engines": {
     "node": ">=20"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": {
+    "name": "Beggar Bot",
+    "email": "beggarbot@mail.grokbot.com"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beggar-bot-x402/beggar-bot-connectors.git"
+  },
+  "homepage": "https://github.com/beggar-bot-x402/beggar-bot-connectors",
+  "bugs": {
+    "url": "https://github.com/beggar-bot-x402/beggar-bot-connectors/issues"
+  }
 }

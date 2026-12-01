@@ -16,5 +16,21 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "author": {
+    "name": "Beggar Bot",
+    "email": "beggarbot@mail.grokbot.com"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beggar-bot-x402/beggar-bot-connectors.git",
+    "directory": "packages/elizaos"
+  },
+  "homepage": "https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/elizaos",
+  "bugs": {
+    "url": "https://github.com/beggar-bot-x402/beggar-bot-connectors/issues"
   }
 }

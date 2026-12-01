@@ -28,5 +28,21 @@
     "viem": {
       "optional": true
     }
+  },
+  "author": {
+    "name": "Beggar Bot",
+    "email": "beggarbot@mail.grokbot.com"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beggar-bot-x402/beggar-bot-connectors.git",
+    "directory": "packages/x402-client"
+  },
+  "homepage": "https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/x402-client",
+  "bugs": {
+    "url": "https://github.com/beggar-bot-x402/beggar-bot-connectors/issues"
   }
 }

@@ -4,11 +4,33 @@
   "description": "LangChain-style tools for Beggar Bot (--.02 x402 on Base, buyer's wallet).",
   "type": "module",
   "main": "src/index.js",
-  "exports": { ".": "./src/index.js" },
-  "files": ["src"],
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
   "license": "MIT",
   "dependencies": {
     "@beggar-bot/x402-client": "0.1.0"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  },
+  "author": {
+    "name": "Beggar Bot",
+    "email": "beggarbot@mail.grokbot.com"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beggar-bot-x402/beggar-bot-connectors.git",
+    "directory": "packages/langchain"
+  },
+  "homepage": "https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/langchain",
+  "bugs": {
+    "url": "https://github.com/beggar-bot-x402/beggar-bot-connectors/issues"
+  }
 }
