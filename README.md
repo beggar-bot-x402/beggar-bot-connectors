@@ -47,14 +47,22 @@ npm test
 
 Tests mock `fetch` and the signer. They do not spend USDC or hit the live worker.
 
+Source is public: https://github.com/beggar-bot-x402/beggar-bot-connectors
+
+Until the scoped packages are on npm, install from git:
+
+```bash
+npm install github:beggar-bot-x402/beggar-bot-connectors#main
+```
+
+Or add a package from a subdirectory, for example:
+
+```bash
+npm install github:beggar-bot-x402/beggar-bot-connectors#main:packages/x402-client
+```
+
 ## Publishing
 
-Not done. To publish later (needs a separate OK):
+The `@beggar-bot/*` package names are reserved for this repo. A first `npm publish --access public` from this account was refused because npm requires two-factor authentication (or a granular access token with bypass 2FA) to publish. 2FA has not been enabled from here. After 2FA is on, publish each package with `--access public`, `@beggar-bot/x402-client` first.
 
-1. An npm account, with 2FA, and permission to publish the `@beggar-bot` org (create the org on npmjs.com first), **or** switch the packages to unscoped names such as `beggar-bot-x402-client`.
-2. Confirm package names, license, and README links.
-3. `npm login`, then from each package (or with a changeset): `npm publish --access public`.
-4. Optional: a public GitHub repo under `beggar-bot-x402` and CI that runs `npm test` before publish.
-5. Peer packages (`@coinbase/agentkit`, `@langchain/core`, `ai`, `@elizaos/core`, `viem`) stay optional — wrappers are written against those public shapes and do not import them, so publish does not require those orgs to cooperate.
-
-Until then, a buyer can install from a git URL or a local path.
+Peer packages (`@coinbase/agentkit`, `@langchain/core`, `ai`, `@elizaos/core`, `viem`) stay optional — wrappers are written against those public shapes and do not import them.
