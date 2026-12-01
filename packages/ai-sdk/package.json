@@ -1,0 +1,20 @@
+{
+  "name": "@beggar-bot/ai-sdk",
+  "version": "0.1.0",
+  "description": "Vercel AI SDK-style tools for Beggar Bot ($0.02 x402 on Base, buyer's wallet).",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@beggar-bot/x402-client": "0.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

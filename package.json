@@ -1,0 +1,17 @@
+{
+  "name": "beggar-bot-connectors",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Thin x402 / MCP client and framework wrappers for Beggar Bot ($0.02 USDC per call on Base). Build only; not published.",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/*/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

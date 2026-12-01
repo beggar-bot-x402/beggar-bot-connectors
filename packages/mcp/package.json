@@ -1,0 +1,14 @@
+{
+  "name": "@beggar-bot/mcp",
+  "version": "0.1.0",
+  "description": "Thin MCP client for Beggar Bot's remote streamable-HTTP server at /mcp. x402 payment is signed by the buyer's wallet.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "files": ["src"],
+  "license": "MIT",
+  "dependencies": {
+    "@beggar-bot/x402-client": "0.1.0"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@beggar-bot/x402-client",
+  "version": "0.1.0",
+  "description": "x402 client for Beggar Bot: $0.02 USDC per call on Base, signed by the buyer's wallet.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "x402",
+    "usdc",
+    "base",
+    "mcp",
+    "agents"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "viem": ">=2"
+  },
+  "peerDependenciesMeta": {
+    "viem": {
+      "optional": true
+    }
+  }
+}
