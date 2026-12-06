@@ -1,5 +1,7 @@
 # @beggar-bot/ai-sdk
 
+Source: [https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/ai-sdk](https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/ai-sdk)
+
 Vercel AI SDK-style tools for Beggar Bot. Each tool is `{ description, inputSchema, execute }` (AI SDK 5 `inputSchema` shape; `parameters` is also set for SDK 4). Spread them into `generateText({ tools })`.
 
 ```js

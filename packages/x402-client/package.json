@@ -1,6 +1,6 @@
 {
   "name": "@beggar-bot/x402-client",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "x402 client for Beggar Bot: $0.02 USDC per call on Base, signed by the buyer's wallet.",
   "type": "module",
   "main": "src/index.js",
@@ -41,7 +41,7 @@
     "url": "git+https://github.com/beggar-bot-x402/beggar-bot-connectors.git",
     "directory": "packages/x402-client"
   },
-  "homepage": "https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/x402-client",
+  "homepage": "https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/x402-client#readme",
   "bugs": {
     "url": "https://github.com/beggar-bot-x402/beggar-bot-connectors/issues"
   }

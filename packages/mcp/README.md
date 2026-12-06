@@ -1,5 +1,7 @@
 # @beggar-bot/mcp
 
+Source: [https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/mcp](https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/mcp)
+
 Talk to the live Beggar Bot MCP at `https://beggar-bot-demand.beggarbot.workers.dev/mcp` (streamable HTTP). Each JSON-RPC call that hits a paid tool is retried with an x402 payment signed by the **buyer's** wallet.
 
 ```js

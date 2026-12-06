@@ -1,6 +1,6 @@
 {
   "name": "@beggar-bot/agentkit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Coinbase AgentKit-style action provider for Beggar Bot (--.02 x402 on Base, buyer's wallet).",
   "type": "module",
   "main": "src/index.js",
@@ -12,7 +12,7 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "@beggar-bot/x402-client": "0.1.0"
+    "@beggar-bot/x402-client": "^0.1.1"
   },
   "engines": {
     "node": ">=20"
@@ -29,7 +29,7 @@
     "url": "git+https://github.com/beggar-bot-x402/beggar-bot-connectors.git",
     "directory": "packages/agentkit"
   },
-  "homepage": "https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/agentkit",
+  "homepage": "https://github.com/beggar-bot-x402/beggar-bot-connectors/tree/main/packages/agentkit#readme",
   "bugs": {
     "url": "https://github.com/beggar-bot-x402/beggar-bot-connectors/issues"
   }
